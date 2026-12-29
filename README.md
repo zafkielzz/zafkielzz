@@ -1,5 +1,5 @@
 # 💫 About Me:
-- 🌐 Portfolio, CV and papers: **[zafkiel-portfolio.vercel.app](https://zafkiel-portfolio.vercel.app/)**
+- 🌐 Portfolio, CV and papers: **[zafkiel-portfolio.vercel.app](https://zafkielportfoliov2.vercel.app/)**
 - 🎓 AI student at **FPT University, Hanoi** (graduating Dec 2026) · First-author paper at **[IEEE IS'26](https://doi.org/10.1109/IS71416.2026.11727222)** · TPC reviewer for **RIVF 2026**
 - 🔭 Currently working on **small language models that run locally** and **cost-aware RAG / LLM systems**
 - 💬 Ask me about **RAG, LLM fine-tuning (QLoRA), constrained decoding, or edge AI (distillation, pruning, INT8 QAT)**
